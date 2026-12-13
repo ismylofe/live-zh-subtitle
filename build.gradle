@@ -1,0 +1,11 @@
+plugins { id 'com.android.application' version '9.5.3' }
+
+android {
+    namespace 'local.audiotest'
+    compileSdk 37
+    defaultConfig { applicationId 'local.audiotest'; minSdk 33; targetSdk 36 }
+    signingConfigs { debug { storeFile file('debug.keystore'); storePassword 'android'; keyAlias 'key'; keyPassword 'android' } }
+    sourceSets { main { manifest.srcFile 'AndroidManifest.xml'; java.srcDirs = ['src'] } }
+}
+
+dependencies { implementation 'com.google.mlkit:translate:17.0.3' }
