@@ -1,3 +1,5 @@
+中文 | [English](README.en.md) | [日本語](README.ja.md)
+
 # Android 影片即時中文字幕（日文／英文 → 繁體中文）
 
 記錄日期：2026-12-14
